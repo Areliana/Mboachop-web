@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { loadShop, ORDERS_URL, PRODUCTS_URL } from "../../lib/load-shop.ts";
+import { loadShop, ORDERS_URL, PRODUCTS_URL } from "../../lib/load-sop.ts";
 import { fakeFetch, jsonFile, type Route } from "./fake-fetch.ts";
 
 const products = jsonFile("products.json");
